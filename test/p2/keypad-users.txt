@@ -1,0 +1,5 @@
+# Sandbox Keypad username list (test/p2). The bundled fallback has only "Remote 2: staff".
+# Edit this file (add your alt account), then press Refresh list in the Sandbox: the new roles apply without a rejoin.
+# name: role1, role2
+Remote 2: staff
+Remote 3: vip

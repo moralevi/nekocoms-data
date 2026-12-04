@@ -1,0 +1,3 @@
+# Sandbox Floating Tags list (test/p2): one display name per line
+Remote 4
+Remote 5
