@@ -1,0 +1,10 @@
+{
+  "name": "P1 remote test pack",
+  "version": 2,
+  "prompts": [
+    "Hello {player}!",
+    "{spinner} spins again",
+    "Roll {rand:1-6}",
+    "こんにちは {player}"
+  ]
+}

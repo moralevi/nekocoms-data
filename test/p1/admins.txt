@@ -1,0 +1,3 @@
+# NekoComs P1 test admin list (remote copy)
+# One VRChat display name per line.
+NekoComsRemoteTestAdmin
